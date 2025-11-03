@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Certificate Verification DApp</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6/dist/ethers.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Blockchain Certificate Verification</h1>
+
+    <div class="card">
+      <h2>Connect Wallet</h2>
+      <button id="connectBtn">Connect MetaMask</button>
+      <div id="account"></div>
+    </div>
+
+    <div class="card">
+      <h2>Issue Certificate</h2>
+      <input id="recipient" placeholder="Recipient name" />
+      <input id="course" placeholder="Course / Title" />
+      <input id="metadata" placeholder="Metadata URI (optional)" />
+      <button id="issueBtn">Issue Certificate</button>
+      <div id="issueResult"></div>
+    </div>
+
+    <div class="card">
+      <h2>Verify Certificate</h2>
+      <input id="certIdInput" placeholder="Certificate ID (hex)" />
+      <button id="verifyBtn">Verify</button>
+      <pre id="verifyResult"></pre>
+    </div>
+
+    <div class="card">
+      <h2>Revoke Certificate</h2>
+      <input id="revokeCertId" placeholder="Certificate ID (hex)" />
+      <button id="revokeBtn">Revoke</button>
+      <div id="revokeResult"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
